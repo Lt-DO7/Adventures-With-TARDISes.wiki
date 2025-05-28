@@ -15,7 +15,7 @@ Please check put the pages! We add quite a bit to AiT.
 5. Helper: TheTardisOwner
 6. Helper Dev: Torchwood1
 7. AIT Devs who helped: Duzo, Maketendo and DrTheo
-8. Founders, No Longer on the Team: Tay and Dino
+8. Founder, No Longer on the Team: Tay
 
 **WE ALSO ADD TARDIS SMOKING**
 
