@@ -125,67 +125,66 @@
 
 * **TARDIM Nathan** By DO7
 
-![Screenshot 2025-05-06 232109](https://github.com/user-attachments/assets/3b6617eb-c420-4019-888e-831955ab5f5e)
+![image](https://github.com/user-attachments/assets/01bb0495-d1f1-40c4-b19b-84bb8e8f624f)
 
 **Left's Models**
 
 * **Smith Box** 
 
-![Screenshot 2025-05-25 014336](https://github.com/user-attachments/assets/8b23b8b1-e293-4683-ac52-f78ab482e779)
+![image](https://github.com/user-attachments/assets/4041ee24-0968-4dea-974a-f1f5a8307205)
 
 * **Type 70**
 
-![image](https://github.com/user-attachments/assets/8228dd45-f553-40b5-8931-c686b79043c4)
+![image](https://github.com/user-attachments/assets/59bf08b2-079a-4d00-b386-2d071e77f83a)
 
 **Blocktis**
 
 * **OG Blocktis** Modelled by Leftisright, Textured by DO7
 
-![Screenshot 2025-05-27 205629](https://github.com/user-attachments/assets/bc0a8092-f4ca-4ddd-8e05-f15d4912a909)
+![image](https://github.com/user-attachments/assets/c7e26709-3e51-469a-a78b-6e7d4e213614)
 
 * **Blocktis V2** By DO7
 
-![image](https://github.com/user-attachments/assets/d6341d8f-f9c2-42d1-a4b8-294967613804)
+![image](https://github.com/user-attachments/assets/ac8dea48-a2b2-4295-8cbb-e69608a84ff3)
 
 * **Blocktis V3** By DO7
 
-![image](https://github.com/user-attachments/assets/f4f96675-c07c-4590-94fc-e04aa0775585)
+![image](https://github.com/user-attachments/assets/5a0e0f92-d408-459c-bf8e-573cce78b0c9)
 
 **Custom Model Exteriors**
 
 * **Classic 2nd**  Modelled by Classic, Done up by DO7
 
-![Screenshot 2025-05-06 233056](https://github.com/user-attachments/assets/7dae1b10-31f5-4441-9f8e-8e2b4b7058fb)
+![image](https://github.com/user-attachments/assets/2f95b8b1-b72d-4bd7-9d82-d5e809925b55)b)
 
 * **Classic 3rd** Modelled by Classic, Done up by DO7
 
-![Screenshot 2025-05-06 232855](https://github.com/user-attachments/assets/e165e713-3c4f-4314-8951-899042ae781e)
+![image](https://github.com/user-attachments/assets/99ca9c19-010f-44a0-9eff-bb56dbcc8bf0)
 
 * **Classic 4th**  Modelled by Classic, Done up by DO7
 
-![Screenshot 2025-05-06 232941](https://github.com/user-attachments/assets/7aa74a88-e971-424d-95e7-4c8fcf00ea41)
+![image](https://github.com/user-attachments/assets/0a49c7b6-01a5-454a-b0f6-7e7892677d7e)
 
 * **The Cube** By DO7
 
-![image](https://github.com/user-attachments/assets/896c04c4-a560-442c-8965-caf058e2cb6e)
+![image](https://github.com/user-attachments/assets/5776286c-d89d-48e7-8c5c-d2f24d5a15ce)
 
 * **Atrium Block** By DO7
 
-![image](https://github.com/user-attachments/assets/7eb5d08f-ce75-43b6-a96a-31c82f972405)
-
+![image](https://github.com/user-attachments/assets/ab59e3f9-208f-4f58-bc37-445e071a75d1)
 * **Deo's Type 70** By DO7
 
-![image](https://github.com/user-attachments/assets/6ab3be71-0368-47af-8090-03e82d6cfbe8)
+![image](https://github.com/user-attachments/assets/8867c6d4-2570-4670-ad41-b8f04fbb8970)
 
 * **Deo's PoliceBox**
 
-![image](https://github.com/user-attachments/assets/23725849-a7b3-4fe8-a299-848cb18668b3)
+![image](https://github.com/user-attachments/assets/1f5e4bdf-c05a-4233-8519-f3b0be3dac98)
 
 **Lego TARDISes** By Joggest and DO7
 
 * **Default**
 
-![Screenshot 2025-05-28 185350](https://github.com/user-attachments/assets/f669046d-77ab-4d9b-b0c2-69dd0f5d1b01)
+![image](https://github.com/user-attachments/assets/08834b0a-5e97-429c-a580-8430592bfa56)
 
 * **Purple**
 
@@ -193,18 +192,18 @@
 
 * **Dark Blue**
 
-![Screenshot 2025-05-28 185321](https://github.com/user-attachments/assets/def2a67c-8936-4d12-bf6e-785dcb59cd1b)
+![image](https://github.com/user-attachments/assets/bc9ed9c0-db4d-4028-a613-b618eb73977f)
 
 **Vast Boxes** By Ouro
 
 * **Default**
 
-![Screenshot 2025-05-25 152430](https://github.com/user-attachments/assets/021a1dba-e8d7-49d8-82a8-fb2391e32522)
+![image](https://github.com/user-attachments/assets/b62c7750-2e17-4c39-bd12-d4c8e8edd339)
 
 * **Coral**
 
-![Screenshot 2025-05-25 151917](https://github.com/user-attachments/assets/14d2d645-137b-41c7-a41c-e9a552097c10)
+![image](https://github.com/user-attachments/assets/b5799438-0ca0-4fb2-8758-0a8d6cd9a6a3)
 
 * **Tokomak**
 
-![Screenshot 2025-05-25 151945](https://github.com/user-attachments/assets/2f2a84c1-32e5-4124-955a-a7134b451c1d)
+![image](https://github.com/user-attachments/assets/75f3cea5-df12-41ea-a492-f80b028b4036)
