@@ -21,15 +21,15 @@
 
 * **Inverted Default** By Dino ((Looks like white chocolate LMAO))
 
-![Screenshot 2025-01-17 202824](https://github.com/user-attachments/assets/db68ccac-a6b6-4343-aa52-d338a675858a)
+![image](https://github.com/user-attachments/assets/62596247-e589-4b6d-a730-3b88378e884e)
 
 * **Porple Box Exterior** By DO7
 
-![Screenshot 2025-01-17 202936](https://github.com/user-attachments/assets/ea319245-cfab-4ca4-ab94-c2c3a1a14728)
+![image](https://github.com/user-attachments/assets/59019af5-accf-4b61-8d98-22068b2e0ef4)
 
 * **Eos Box Exterior** By DO7
 
-![Screenshot 2025-01-17 202903](https://github.com/user-attachments/assets/33e14515-7498-4df5-9a34-54b83c3c623d)
+![image](https://github.com/user-attachments/assets/2fe78e5f-9903-4bc6-ba04-a3fe912d23ac)
 
 * **Overgrown Eos Box Exterior** By DO7
 
@@ -49,7 +49,7 @@
 
 * **Glasglow** By thetardisowner
 
-![Screenshot 2025-05-06 232216](https://github.com/user-attachments/assets/a96d2472-8092-47c6-a799-a0cae0a38cfa)
+![image](https://github.com/user-attachments/assets/53d98197-7fc0-41a4-b30b-7db32cbfa9dd)
 
 * **NathanBox** Designed By NathanGames2020, Made By DO7
 
