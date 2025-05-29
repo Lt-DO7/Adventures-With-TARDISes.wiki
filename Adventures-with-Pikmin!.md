@@ -18,7 +18,7 @@ This will include the Pikmin onions from Pikmin into AWT for the AIT TARDISes ma
 
 * **Blue Onion Exterior**
 
-![Screenshot 2025-04-25 013944](https://github.com/user-attachments/assets/e14fd512-a231-451c-b1ce-0a5817c5483e)
+![water](https://github.com/user-attachments/assets/36516f58-1931-4a27-af50-c4c795b6bddd)
 
 * **Purple Onion Exterior**
 
