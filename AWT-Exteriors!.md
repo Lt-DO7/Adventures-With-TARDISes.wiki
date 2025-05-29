@@ -188,7 +188,7 @@
 
 * **Purple**
 
-![Screenshot 2025-05-28 185251](https://github.com/user-attachments/assets/20d0dcaa-78f7-41f3-bcd9-32bc8a4d6fef)
+![image](https://github.com/user-attachments/assets/545c6c29-1a21-448d-947d-3caee0719337)
 
 * **Dark Blue**
 
