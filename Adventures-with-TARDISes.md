@@ -5,6 +5,12 @@ Hello, welcome to the Adventures in Time Addon mod called Adventures with TARDIS
 
 **Atrium Section**
 
+* **Atrium Ores**
+
+![Screenshot 2025-05-29 023124](https://github.com/user-attachments/assets/ec260b08-1081-48b9-b7fe-aed41f64d5fe)
+
+![Uploading Screenshot 2025-05-29 023133.png…]()
+
 * Atrium
 
 Mine Atrium Ore to get, will need iron pickaxe.
