@@ -1,4 +1,5 @@
-![awt](https://github.com/user-attachments/assets/699b238c-7e1b-4aef-a1c0-41ba27fdf6cf)
+
+![awt](https://github.com/user-attachments/assets/50ea6417-a889-4341-bbdb-987e7a68a7de)
 
 This AiT Addon is brought to you by the AWT Team!
 Please check put the pages! We add quite a bit to AiT.
@@ -16,8 +17,3 @@ Please check put the pages! We add quite a bit to AiT.
 6. Helper Dev: Torchwood1
 7. AIT Devs who helped: Duzo, Maketendo and DrTheo
 8. Founder, No Longer on the Team: Tay
-
-**WE ALSO ADD TARDIS SMOKING**
-
-![image](https://github.com/user-attachments/assets/f68bc294-ac37-4f6c-b397-ab318d34ef52)
-
