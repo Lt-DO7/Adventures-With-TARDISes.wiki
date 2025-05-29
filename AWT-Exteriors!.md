@@ -5,15 +5,15 @@
 
 * **GambleBox** By Loqor, Andromeda. Designed by DO7
 
-![image](https://github.com/user-attachments/assets/4d3f3d32-2cb4-44cd-8a14-115493aa9f36)
+![image](https://github.com/user-attachments/assets/272e9b84-cf10-4a5c-93c0-953e9fe5d127)
 
 * **Toywardian** By DO7 and ED
 
-![Screenshot 2025-05-06 233222](https://github.com/user-attachments/assets/8bcd2675-6579-4260-9dc1-704c30204028)
+![image](https://github.com/user-attachments/assets/09bc239d-6226-4f08-bfe1-71baaa0496fc)
 
 * **73 GambleBox** By DO7
 
-![Screenshot 2025-01-24 224415](https://github.com/user-attachments/assets/b11feb05-5a23-423a-91df-8f327c416fd6)
+![image](https://github.com/user-attachments/assets/097debfd-be92-4f78-8e79-1040c7ebf668)
 
 * **Bill Cipher Exterior** by DO7
 
@@ -41,11 +41,11 @@
 
 * **Overgrown DO7 Exterior** By DO7
 
-![Screenshot 2025-01-24 230718](https://github.com/user-attachments/assets/30c0f5d2-9f70-4545-93e5-561d27f6e204)
+![image](https://github.com/user-attachments/assets/1b82a641-ab62-4c13-a9e2-2af93b374d21)
 
 * **Textured...?** By DO7
 
-![image](https://github.com/user-attachments/assets/ec602d69-d8db-495d-ac82-04dfe4855c1b)
+![image](https://github.com/user-attachments/assets/32515071-e819-4091-ad63-acbf6ed4423a)
 
 * **Glasglow** By thetardisowner
 
@@ -53,7 +53,7 @@
 
 * **NathanBox** Designed By NathanGames2020, Made By DO7
 
-![Screenshot 2025-05-06 232316](https://github.com/user-attachments/assets/63871e5d-13b8-4f67-ab27-cd0362ec4cf2)
+![image](https://github.com/user-attachments/assets/9672b157-777a-46af-911a-2fa008e84fba)
 
 * **2D Box** By DO7
 
@@ -61,11 +61,11 @@
 
 * **2D GambleBox** By DO7
 
-![Screenshot 2025-05-06 232832](https://github.com/user-attachments/assets/a10f93de-193b-4c1f-a5e8-6095d212700f)
+![image](https://github.com/user-attachments/assets/a6e36a2c-3a31-4dc2-8de5-5deff31ec131)
 
 * **Atrium Box** By DO7
 
-![Screenshot 2025-05-06 232416](https://github.com/user-attachments/assets/030be8fb-d5a1-4a80-b2b0-d1ae2634ff36)
+![image](https://github.com/user-attachments/assets/bb5f506f-1c6a-4ce1-8d3a-37bfd1751e4f)
 
 * **Memory Box** By DO7
 
@@ -73,11 +73,11 @@
 
 * **Crimson Box** By DO7, Designed by dwtnt2024
 
-![Screenshot 2025-05-11 224621](https://github.com/user-attachments/assets/4a001e48-b138-4945-b5bc-2182fd123bb5)
+![image](https://github.com/user-attachments/assets/162f188d-ccdf-4010-9554-866ab42258d8)
 
 * **Zen Box** By DO7, Designed by dwtnt2024
 
-![image](https://github.com/user-attachments/assets/99ecde2a-346e-4c58-b1a7-b6428d8341de)
+![image](https://github.com/user-attachments/assets/3b94eb05-4121-4d32-ac4f-2f836d8931ec)
 
 **Classic Police Box Exteriors**
 
