@@ -1,5 +1,5 @@
 
-![Pikmin](https://github.com/user-attachments/assets/6fac242b-9975-4787-8b14-26a209c27ce6)
+![pikmin](https://github.com/user-attachments/assets/ba043cd6-57bb-47c8-bc70-4ef1c79ab9a7)
 
 FOR NOW ONION ANIMATIONS REMOVED - WILL ADD WHEN POSSIBLE!
 
@@ -49,25 +49,3 @@ This will include the Pikmin onions from Pikmin into AWT for the AIT TARDISes ma
 ![image](https://github.com/user-attachments/assets/6723db39-1251-4949-8c91-083774742791)
 
 **Onion Animations** By Andromeda
-
-* **De-Mat Animation**
-
-![onion](https://github.com/user-attachments/assets/439000cb-1c2d-4ee8-afcf-d6929984b29c)
-
-* **Re-Mat Animation**
-
-![Onion_Model](https://github.com/user-attachments/assets/5ada7fb1-ce66-4529-ae93-5391b59304e0)
-
-**Interiors** By NathanGames2020
-
-* **Red Onion Interior**
-
-![pikminred](https://github.com/user-attachments/assets/e20033b7-51c2-4672-b468-cb72decc1c48)
-
-* **Yellow Onion Interior**
-
-![pikminyellow](https://github.com/user-attachments/assets/a57f113f-ca25-4adb-9405-67936ba3aed0)
-
-* **Blue Onion Interior**
-
-![pikminblue](https://github.com/user-attachments/assets/404a79b7-6684-4adf-98e9-6295c634e478)
