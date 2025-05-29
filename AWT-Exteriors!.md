@@ -83,45 +83,45 @@
 
 * **Classic Cartoon Porple Box** By DO7
 
-![Screenshot 2025-05-06 232141](https://github.com/user-attachments/assets/ceeca29c-d2c6-4fe5-bb5c-416ea2b5928c)
+![image](https://github.com/user-attachments/assets/ac73d6e5-65fb-4b9e-b0a9-824d4ee2d62f)
 
 * **Classic Memory Box** By DO7
 
-![Screenshot 2025-05-06 232244](https://github.com/user-attachments/assets/e29ebd93-67aa-47cc-9942-9776d877e3b4)
+![image](https://github.com/user-attachments/assets/86b847c9-7bbe-4298-b557-7920d8d71f01)
 
 **Phone Booth Exteriors**
 
 * **GambleBox Phone Booth** By Andromeda and DO7
 
-![Screenshot 2025-05-07 182425](https://github.com/user-attachments/assets/567dd3ee-02bf-4b93-8d39-f1ef255c40f6)
+![image](https://github.com/user-attachments/assets/221d84ff-9252-4e8c-a1d4-8261cff2b534)
 
 * **K6** By Andromeda
 
-![Screenshot 2025-05-07 174001](https://github.com/user-attachments/assets/4903db05-3693-49ed-b69b-59ed09091e44)
+![image](https://github.com/user-attachments/assets/3441a5d2-8223-4caa-b4c1-67aec766437e)
 
 * **Future K6** By Andromeda
 
-![Screenshot 2025-05-07 174252](https://github.com/user-attachments/assets/3892f760-d036-47a0-ae24-39a1a9286dbc)
+![image](https://github.com/user-attachments/assets/263b5097-3c2d-4c6a-ab36-30054b22c530)
 
 * **Bee booth (Memorial for Jean Bishop)** By DO7
 
-![image](https://github.com/user-attachments/assets/119b9d68-dd61-4aea-bb98-61efd1c9ea52)
+![image](https://github.com/user-attachments/assets/b43580b1-1f97-4179-9682-65238f879242)
 
 **TT-Capsule Exteriors**
 
 * **Burnt Capsule** By DO7
 
-![Screenshot 2025-05-06 233124](https://github.com/user-attachments/assets/0f9c3081-91db-4a00-96e7-d802ec209745)
+![image](https://github.com/user-attachments/assets/b3bac790-d312-4eae-b021-22937dc42e5b)
 
 **TARDIM Exteriors**
 
 * **OG TARDIM** By thetardisowner
 
-![Screenshot 2025-05-06 232007](https://github.com/user-attachments/assets/81b60396-55f1-4d4e-a51b-91a57b35aad4)
+![image](https://github.com/user-attachments/assets/bdc097c8-0999-4031-a1cb-e701f6c2bd36)
 
 * **TARDIM GambleBox** By DO7
 
-![Screenshot 2025-05-06 232043](https://github.com/user-attachments/assets/46f1e592-17f4-442b-86a3-def06995d1e1)
+![image](https://github.com/user-attachments/assets/bc134f2b-d8dc-4559-8fea-a33128575fd1)
 
 * **TARDIM Nathan** By DO7
 
