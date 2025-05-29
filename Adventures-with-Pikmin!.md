@@ -53,5 +53,3 @@ This will include the Pikmin onions from Pikmin into AWT for the AIT TARDISes ma
 * **Multi Onion Exterior**
 
 ![image](https://github.com/user-attachments/assets/21d9c46b-0272-438f-aebf-de76ef5e1f93)
-
-**Onion Animations** By Andromeda
