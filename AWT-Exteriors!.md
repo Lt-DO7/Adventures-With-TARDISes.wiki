@@ -17,7 +17,7 @@
 
 * **Bill Cipher Exterior** by DO7
 
-![Screenshot 2025-01-17 203124](https://github.com/user-attachments/assets/45da30c0-569f-4a4b-9268-d08bdebc5338)
+![image](https://github.com/user-attachments/assets/0cfe1e9b-1b34-4293-a57e-d3a2cf32dc44)
 
 * **Inverted Default** By Dino ((Looks like white chocolate LMAO))
 
@@ -33,11 +33,11 @@
 
 * **Overgrown Eos Box Exterior** By DO7
 
-![image](https://github.com/user-attachments/assets/86174c6c-4eee-4cc8-bab0-7bb507cc8c4d)
+![image](https://github.com/user-attachments/assets/8905cf09-6342-46c5-8a88-5578f22856af)
 
 * **DO7 Exterior** By DO7
 
-![Screenshot 2025-01-17 203014](https://github.com/user-attachments/assets/1e20e195-7449-44b4-99f3-d06a71b7de82)
+![image](https://github.com/user-attachments/assets/dace04f2-f028-4876-bd5a-087cb1b3e138)
 
 * **Overgrown DO7 Exterior** By DO7
 
@@ -57,7 +57,7 @@
 
 * **2D Box** By DO7
 
-![Screenshot 2025-05-06 232720](https://github.com/user-attachments/assets/d1a2c630-4e9b-489e-8586-ae66a85c7cd7)
+![image](https://github.com/user-attachments/assets/8e1f5770-5ebb-4625-bb9e-fef76222df20)
 
 * **2D GambleBox** By DO7
 
@@ -69,7 +69,7 @@
 
 * **Memory Box** By DO7
 
-![Screenshot 2025-05-06 232749](https://github.com/user-attachments/assets/46d923b4-7ccf-4537-84ed-d90671ec8506)
+![image](https://github.com/user-attachments/assets/cb47f97e-b3f2-4df3-a4cc-fe0f0f32f539)
 
 * **Crimson Box** By DO7, Designed by dwtnt2024
 
