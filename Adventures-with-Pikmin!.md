@@ -27,15 +27,18 @@ This will include the Pikmin onions from Pikmin into AWT for the AIT TARDISes ma
 
 * **White Onion Exterior**
 
-![Screenshot 2025-04-25 014157](https://github.com/user-attachments/assets/5676dcce-87ca-4770-adb5-760513518250)
+![image](https://github.com/user-attachments/assets/9bec19ef-f5c9-436e-8a63-268d82deffe8)
+
 
 * **Grey Onion Exterior**
 
-![Screenshot 2025-04-25 014055](https://github.com/user-attachments/assets/e2b86016-3fb2-4ccc-aa27-5ceaf38321ac)
+![image](https://github.com/user-attachments/assets/0505df58-d935-4c27-86e7-acfd5135f590)
+
 
 * **Pink Onion Exterior**
 
-![Screenshot 2025-04-25 014130](https://github.com/user-attachments/assets/c9da2d5e-8944-4a97-bfff-2656adfc79dd)
+![image](https://github.com/user-attachments/assets/3aafe726-d6b2-4f8f-8f7f-ec5a177bc0f6)
+
 
 * **Light Blue Onion Exterior**
 
@@ -44,10 +47,10 @@ This will include the Pikmin onions from Pikmin into AWT for the AIT TARDISes ma
 
 * **Lime Onion Exterior**
 
-![Screenshot 2025-04-25 014340](https://github.com/user-attachments/assets/44d38dd2-6b3b-400a-a8df-59e8189ef0c0)
+![image](https://github.com/user-attachments/assets/66e72b2b-edd7-4bc6-81f8-42ffe195dbc8)
 
 * **Multi Onion Exterior**
 
-![image](https://github.com/user-attachments/assets/6723db39-1251-4949-8c91-083774742791)
+![image](https://github.com/user-attachments/assets/21d9c46b-0272-438f-aebf-de76ef5e1f93)
 
 **Onion Animations** By Andromeda
