@@ -129,6 +129,10 @@
 
 ![awakenedinterior](https://github.com/user-attachments/assets/b5d87365-7890-4927-ba4e-7561da7248b9)
 
+* **Stainedwood Interior** By thetardisowner
+
+![stainedwoodinteror](https://github.com/user-attachments/assets/2668e231-f4f8-4185-a0a4-f4b2ed88e57b)
+
 * **Woodwork** By DO7
 
 ![woodwork](https://github.com/user-attachments/assets/4205167a-98ce-4444-8d6b-5495dba1c3ee)
