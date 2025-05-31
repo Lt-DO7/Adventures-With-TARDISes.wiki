@@ -14,6 +14,7 @@ Please check put the pages! We add quite a bit to AiT.
 3. Co-Owner, Asset maker: Leftisright
 4. Helper: NathanGames2020
 5. Helper: TheTardisOwner
-6. Helper Dev: Torchwood1
-7. AIT Devs who helped: Duzo, Maketendo and DrTheo
-8. Founder, No Longer on the Team: Tay
+6. Helper: Rhamnous
+7. Helper Dev: Torchwood1
+8. AIT Devs who helped: Duzo, Maketendo and DrTheo
+9. Founder, No Longer on the Team: Tay
