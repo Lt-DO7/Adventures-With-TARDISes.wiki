@@ -117,6 +117,10 @@
 
 ![hell](https://github.com/user-attachments/assets/99861ce1-09db-46b1-a640-87fd9f595f0f)
 
+* **Hearth Interior** By Rhamnous
+
+![Hearth](https://github.com/user-attachments/assets/98f6ae60-14ad-4343-ba07-cccc3c17e314)
+
 * **Medieval Interior** By thetardisowner
 
 ![medieval](https://github.com/user-attachments/assets/0fa55684-8194-4b41-a4fc-106708e0c34c)
