@@ -1,5 +1,5 @@
 
-![awt](https://github.com/user-attachments/assets/d9388d6a-dc6f-4a85-bb65-19272b8872f0)
+![image](https://github.com/user-attachments/assets/81ce7d67-039f-4121-8853-784260c65691)
 
 Hello, welcome to the Adventures in Time Addon mod called Adventures with TARDIS! This addon improves the quality of life for the AIT TARDISes.
 
