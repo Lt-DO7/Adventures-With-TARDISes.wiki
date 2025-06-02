@@ -17,4 +17,3 @@ Please check put the pages! We add quite a bit to AiT.
 6. Helper: Rhamnous
 7. Helper Dev: Torchwood1
 8. AIT Devs who helped: Duzo, Maketendo and DrTheo
-9. Founder, No Longer on the Team: Tay
