@@ -127,6 +127,10 @@
 
 ![image](https://github.com/user-attachments/assets/01bb0495-d1f1-40c4-b19b-84bb8e8f624f)
 
+**Deo's Hot Tub Time Machines**
+
+![image](https://github.com/user-attachments/assets/c1152e8e-fc35-4a45-8ccb-c9d98c4b3ab1)
+
 **Left's Models**
 
 * **Smith Box** 
