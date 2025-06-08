@@ -152,3 +152,7 @@
 * **Time Lord fairy tales** By Leftisright
 
 ![timelordfairytale](https://github.com/user-attachments/assets/209a0935-a8ac-4a9a-9d23-5bc2a1cc825a)
+
+* **Tomb Raider** By NathanGames2020 and Tree
+
+![tomb_raider - Copy](https://github.com/user-attachments/assets/cf4c5da2-6b6c-46af-8eed-c8eddee8f1e5)
