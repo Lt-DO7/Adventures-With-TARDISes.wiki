@@ -198,6 +198,10 @@
 
 ![image](https://github.com/user-attachments/assets/bc9ed9c0-db4d-4028-a613-b618eb73977f)
 
+**Lego Dimension TARDIS** By DragonQuaffle
+
+![Screenshot 2025-06-08 142347](https://github.com/user-attachments/assets/52c0766e-ecbb-41f9-82a6-ea4519400d4c)
+
 **Vast Boxes** By Ouro
 
 * **Default**
