@@ -153,6 +153,15 @@
 
 ![timelordfairytale](https://github.com/user-attachments/assets/209a0935-a8ac-4a9a-9d23-5bc2a1cc825a)
 
-* **Tomb Raider** By NathanGames2020 and Tree
+* **Tomb Raider** By Trerrtury and NathanGames2020
 
 ![tomb_raider - Copy](https://github.com/user-attachments/assets/cf4c5da2-6b6c-46af-8eed-c8eddee8f1e5)
+
+* **Angelic** By NathanGames2020
+
+![angelic](https://github.com/user-attachments/assets/73aa92c0-b0bc-4b46-9a9b-426abb28d55d)
+
+
+* **Diner** By NathanGames2020
+
+![diner](https://github.com/user-attachments/assets/1d5aa61c-e93e-48ce-8930-f8902ba4d62a)
