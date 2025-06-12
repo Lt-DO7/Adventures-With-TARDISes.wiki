@@ -79,6 +79,10 @@
 
 ![image](https://github.com/user-attachments/assets/3b94eb05-4121-4d32-ac4f-2f836d8931ec)
 
+* **Rhamnous Box** By Rhamnous
+
+![2025-06-12_19 51 34](https://github.com/user-attachments/assets/cb0dd8bb-19ba-4753-9585-409efbf3ce7e)
+
 **Classic Police Box Exteriors**
 
 * **Classic Cartoon Porple Box** By DO7
@@ -215,3 +219,4 @@
 * **Tokomak**
 
 ![image](https://github.com/user-attachments/assets/75f3cea5-df12-41ea-a492-f80b028b4036)
+
