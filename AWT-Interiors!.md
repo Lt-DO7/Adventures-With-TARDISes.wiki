@@ -165,3 +165,8 @@
 * **Diner** By NathanGames2020
 
 ![diner](https://github.com/user-attachments/assets/1d5aa61c-e93e-48ce-8930-f8902ba4d62a)
+
+* **Harmony** By Rhamnous
+
+![image](https://github.com/user-attachments/assets/e00a7670-e067-4d5f-80a2-4500f3c83710)
+
