@@ -139,7 +139,7 @@
 
 * **Smith Box** 
 
-![image](https://github.com/user-attachments/assets/4041ee24-0968-4dea-974a-f1f5a8307205)
+![image](https://github.com/user-attachments/assets/e42b61a7-9124-4093-bce6-da5f01f57c58)
 
 * **Type 70**
 
