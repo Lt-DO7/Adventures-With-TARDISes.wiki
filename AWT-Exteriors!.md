@@ -81,7 +81,7 @@
 
 * **Rhamnous Box** By Rhamnous
 
-![2025-06-12_19 51 34](https://github.com/user-attachments/assets/cb0dd8bb-19ba-4753-9585-409efbf3ce7e)
+![image](https://github.com/user-attachments/assets/6f7a292d-7c5b-40d1-9aa1-9cdc7ea6719e)
 
 **Classic Police Box Exteriors**
 
