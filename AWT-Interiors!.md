@@ -174,3 +174,8 @@
 
 ![travelers_respite_-_Copy](https://github.com/user-attachments/assets/3467f3c6-6abf-4962-9a43-cba4ed8b07eb)
 
+* **Type 70** By Andromeda 
+
+
+![70default](https://github.com/user-attachments/assets/42baf9ff-ec0d-4b6a-854f-a76ecf4de602)
+
