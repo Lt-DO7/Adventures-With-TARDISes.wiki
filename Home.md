@@ -9,11 +9,10 @@ Please check put the pages! We add quite a bit to AiT.
 [Curseforge Page](https://www.curseforge.com/minecraft/mc-mods/awt-adventures-with-tardis)
 
 **The Current Team consists of:**
-1. Founder, Main Dev: DO7
-2. Founder, Main Dev: Dino
-3. Co-Owner, Asset maker: Leftisright
-4. Helper: NathanGames2020
-5. Helper: TheTardisOwner
-6. Helper: Rhamnous
-7. Helper Dev: Torchwood1
-8. AIT Devs who helped: Duzo, Maketendo and DrTheo
+1. Founder, Main Dev: Dino
+2. Co-Owner, Asset maker: Leftisright
+3. Helper: NathanGames2020
+4. Helper: TheTardisOwner
+5. Helper: Rhamnous
+6. Helper Dev: Torchwood1
+7. AIT Devs who helped: Duzo, Maketendo and DrTheo
