@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/426f220f-fccd-461f-b65e-5b0537a3d2f1)
+<img width="2048" height="497" alt="awt logo" src="https://github.com/user-attachments/assets/eac09982-fbbf-4517-b25b-27584101b6dd" />
 
 This AiT Addon is brought to you by the AWT Team!
 Please check put the pages! We add quite a bit to AiT.
@@ -10,9 +10,8 @@ Please check put the pages! We add quite a bit to AiT.
 
 **The Current Team consists of:**
 1. Founder, Main Dev: Dino
-2. Co-Owner, Asset maker: Leftisright
-3. Helper: NathanGames2020
-4. Helper: TheTardisOwner
-5. Helper: Rhamnous
-6. Helper Dev: Torchwood1
-7. AIT Devs who helped: Duzo, Maketendo and DrTheo
+2. Founder, Jr Dev: DO7
+3. Current Owner: Leftisright
+4. Jr Dev/Assets: Rhamnous
+5. Assets: thetardisowner and NathanGames2020
+**Special thanks to Theo and Duzo as well!**
