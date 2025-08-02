@@ -1,5 +1,5 @@
 
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e9923422-db57-4669-97ca-05c9d6227222" />
+<img width="2048" height="497" alt="image" src="https://github.com/user-attachments/assets/65b9e767-18bc-4710-8f98-1039859fb682" />
 
 This AiT Addon is brought to you by the AWT Team!
 Please check put the pages! We add quite a bit to AiT.
