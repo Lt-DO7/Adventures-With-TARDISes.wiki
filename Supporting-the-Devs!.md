@@ -23,6 +23,10 @@ https://ko-fi.com/andromeda24278
 https://ko-fi.com/Parkerva
 
 **AIT Dev Support**
+**Theo's Section**
+* Theo's Boosty
+https://boosty.to/dr.theo
+
 **Loqor's Section**
 * Loqor's Kofi
 https://ko-fi.com/loqor
