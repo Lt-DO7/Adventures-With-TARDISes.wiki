@@ -67,6 +67,7 @@ Crafting
 
 * K-9
 
+<img width="608" height="596" alt="image" src="https://github.com/user-attachments/assets/3fe3c7ff-7891-495d-86a4-3304cce9deea" />
 
 * Prototype Cyberman
 
