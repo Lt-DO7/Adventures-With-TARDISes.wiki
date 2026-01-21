@@ -8,11 +8,32 @@ We have many new categories like Modern Boxes, Lego-Styled, The Onion, Vanilla-S
 
 <img width="699" height="815" alt="image" src="https://github.com/user-attachments/assets/2ac470a2-1733-4d53-b3d5-e207eede2668" />
 
+**Crafting Items!**
+
+**Atrium** You fine Atrium ores underground and you mine them with a iron picaxe! 
+
+<img width="53" height="55" alt="image" src="https://github.com/user-attachments/assets/b541aea4-3bbe-4535-85a9-c5d8d93a4824" />
+
+**Energised Atrium**
+
+<img width="371" height="185" alt="image" src="https://github.com/user-attachments/assets/bdf2a6af-c6f7-4824-8909-beccaf94e4b0" />
+
+**Atrium Core**
+
+<img width="373" height="185" alt="image" src="https://github.com/user-attachments/assets/9e8399c5-a11e-45eb-b2e1-d9b4bac58896" />
+
+**Processing Unit** Used to tame K-9 and craft!
+
+<img width="370" height="183" alt="image" src="https://github.com/user-attachments/assets/09e1ccc6-879e-41a2-9287-0099c5556be2" />
+
+**Atriacoal** Used in furnaces to smelt items.
+
+<img width="372" height="184" alt="image" src="https://github.com/user-attachments/assets/99041261-bbd6-46ad-bb16-65f211a4501a" />
+
 **Vortex Manipulators** We have two different models! Our gui is a W.I.P and you will have to set GUI scaling to 3 as we have not finished the auto scaling for the GUI.
 
 <img width="374" height="185" alt="image" src="https://github.com/user-attachments/assets/58ded4df-c4d6-4861-8075-3f4aa4033fc7" />
 <img width="372" height="184" alt="image" src="https://github.com/user-attachments/assets/f492675b-20e8-44b8-ab16-332986a5c505" />
-
 
 **AWT Mobs!**
 
