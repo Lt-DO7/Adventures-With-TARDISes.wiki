@@ -3,6 +3,52 @@
 
 Hello, welcome to the Adventures in Time Addon mod called Adventures with TARDIS! This addon improves the quality of life for the AIT TARDISes. Please install JEI to see all crafting recipes!
 
+**AWT TARDIS Exteriors**
+We have many new categories like Modern Boxes, Lego-Styled, The Onion, Vanilla-Styled, TT Capsules, Space/Time Ships, Classic Boxes and Hot Tubs.
+
+**Vortex Manipulators** We have two different models! Our gui is a W.I.P and you will have to set GUI scaling to 3 as we have not finished the auto scaling for the GUI.
+
+<img width="374" height="185" alt="image" src="https://github.com/user-attachments/assets/58ded4df-c4d6-4861-8075-3f4aa4033fc7" />
+<img width="372" height="184" alt="image" src="https://github.com/user-attachments/assets/f492675b-20e8-44b8-ab16-332986a5c505" />
+
+
+**AWT Mobs!**
+
+**Cybermat**
+This creature spawns in snow/ice biomes. Although only one spawns be careful as this little guy can pack a punch.
+
+<img width="892" height="689" alt="image" src="https://github.com/user-attachments/assets/27cd9bc8-f9e3-4d75-8933-554a142122d9" />
+
+**K-9**
+This robot dog first seen in classic who is now in minecraft! His crafting egg is craftable and you can tame him with processing Units!
+
+<img width="761" height="543" alt="image" src="https://github.com/user-attachments/assets/26812d84-65f2-4258-8a49-7f7df5d1620f" />
+
+* Crafting K-9
+
+<img width="374" height="184" alt="image" src="https://github.com/user-attachments/assets/9a8187cb-f214-4df2-9cf9-a836ab2664e3" />
+
+**Roundels!**
+
+<img width="504" height="318" alt="image" src="https://github.com/user-attachments/assets/a0b8cef5-4778-44d6-91a0-69306c9ca6e8" />
+
+**Clothing**
+
+<img width="506" height="310" alt="image" src="https://github.com/user-attachments/assets/26da3f28-de25-4e04-ac3a-4c8710912604" />
+
+**Sonic Shades**
+
+The W.I.P Sonic Shades can be linked to an AiT TARDIS and it can summon the TARDIS and also show you the controls making unstablised flight easier! They require artron energy to charge so be sure to stock up on fully energised crytals!
+
+<img width="372" height="182" alt="image" src="https://github.com/user-attachments/assets/73c99175-6a3b-4ee4-bff6-34a84adad10e" />
+
+**The Doctor's Spoon**
+
+Yes! We even have the infamous Spoon. It works like a iron sword, iron shovel and a shield all in one!
+
+<img width="374" height="184" alt="image" src="https://github.com/user-attachments/assets/6a97c4f8-2719-4288-85aa-30c1b490c1d6" />
+
+
 ![pikmin](https://github.com/user-attachments/assets/ba043cd6-57bb-47c8-bc70-4ef1c79ab9a7)
 
 FOR NOW ONION ANIMATIONS REMOVED - WILL ADD WHEN POSSIBLE!
