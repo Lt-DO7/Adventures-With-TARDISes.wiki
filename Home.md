@@ -13,5 +13,5 @@ Please check put the pages! We add quite a bit to AiT.
 2. Founder, Jr Dev: DO7
 3. Current Owner: Leftisright
 4. Jr Dev/Assets: Rhamnous
-5. Assets: thetardisowner and NathanGames2020
+5. Assets: thetardisowner, NathanGames2020 and Kitkatcae!
 **Special thanks to Theo and Duzo as well!**
