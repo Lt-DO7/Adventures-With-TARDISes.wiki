@@ -71,6 +71,14 @@ Yes! We even have the infamous Spoon. It works like a iron sword, iron shovel an
 
 <img width="374" height="184" alt="image" src="https://github.com/user-attachments/assets/6a97c4f8-2719-4288-85aa-30c1b490c1d6" />
 
+**Built-In Resource Packs!**
+
+<img width="572" height="424" alt="image" src="https://github.com/user-attachments/assets/077642fc-7151-49fc-84db-d2b1f04d9764" />
+<img width="572" height="333" alt="image" src="https://github.com/user-attachments/assets/4d220b71-dd6e-4928-ba06-ac2f4a439d4c" />
+
+**Handles Prank**
+
+If you have teh AiT handles in the sonic port and say either "Handles kys" or "Handles Kill yourself" it will self destruct your TARDIS... There is no way I know to revert this sooo.. You are screwed..
 
 ![pikmin](https://github.com/user-attachments/assets/ba043cd6-57bb-47c8-bc70-4ef1c79ab9a7)
 
