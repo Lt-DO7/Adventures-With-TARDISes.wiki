@@ -6,6 +6,8 @@ Hello, welcome to the Adventures in Time Addon mod called Adventures with TARDIS
 **AWT TARDIS Exteriors**
 We have many new categories like Modern Boxes, Lego-Styled, The Onion, Vanilla-Styled, TT Capsules, Space/Time Ships, Classic Boxes and Hot Tubs.
 
+<img width="699" height="815" alt="image" src="https://github.com/user-attachments/assets/2ac470a2-1733-4d53-b3d5-e207eede2668" />
+
 **Vortex Manipulators** We have two different models! Our gui is a W.I.P and you will have to set GUI scaling to 3 as we have not finished the auto scaling for the GUI.
 
 <img width="374" height="185" alt="image" src="https://github.com/user-attachments/assets/58ded4df-c4d6-4861-8075-3f4aa4033fc7" />
@@ -55,3 +57,5 @@ FOR NOW ONION ANIMATIONS REMOVED - WILL ADD WHEN POSSIBLE!
 
 **Hello, welcome to DO7's DLC for AWT.**
 This will include the Pikmin onions from Pikmin into AWT for the AIT TARDISes making it a brand new TARDIS model. It will include its own dematerialisation and materialisation animation and sounds! Currently DO7 and Andromeda work on it.
+
+<img width="900" height="756" alt="image" src="https://github.com/user-attachments/assets/26ee7f6e-6f1f-462e-8c7e-0c83f8d20c38" />
