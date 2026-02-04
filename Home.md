@@ -10,8 +10,7 @@ Please check put the pages! We add quite a bit to AiT.
 
 **The Current Team consists of:**
 1. Founder, Main Dev: Dino
-2. Founder, Jr Dev: DO7
-3. Current Owner: Leftisright
-4. Jr Dev/Assets: Rhamnous
-5. Assets: thetardisowner, NathanGames2020 and Kitkatcae!
+2. Current Owner: Leftisright
+3. Jr Dev/Assets: Rhamnous
+4. Assets: thetardisowner, NathanGames2020 and Kitkatcae!
 **Special thanks to Theo and Duzo as well!**
