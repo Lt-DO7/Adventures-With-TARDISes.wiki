@@ -1,9 +1,4 @@
 * **AWT Team Section**
-
-**DO7's Section**
-* DO7's Ko-Fi
-https://ko-fi.com/lt_do7
-
 **Left's Section**
 
 **Dino's Section**
