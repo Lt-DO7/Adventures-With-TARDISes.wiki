@@ -30,26 +30,30 @@ We have many new categories like Modern Boxes, Lego-Styled, The Onion, Vanilla-S
 
 <img width="372" height="184" alt="image" src="https://github.com/user-attachments/assets/99041261-bbd6-46ad-bb16-65f211a4501a" />
 
+**Weapon Matrix**
+
+<img width="372" height="187" alt="image" src="https://github.com/user-attachments/assets/a690e07c-3aac-43d6-b1a8-f186bc1ee3c4" />
+
 **Vortex Manipulators** We have two different models! Our gui is a W.I.P and you will have to set GUI scaling to 3 as we have not finished the auto scaling for the GUI.
 
-<img width="374" height="185" alt="image" src="https://github.com/user-attachments/assets/58ded4df-c4d6-4861-8075-3f4aa4033fc7" />
-<img width="372" height="184" alt="image" src="https://github.com/user-attachments/assets/f492675b-20e8-44b8-ab16-332986a5c505" />
+<img width="371" height="179" alt="image" src="https://github.com/user-attachments/assets/2bb8ae0a-becc-4efe-a195-af0cb23e6f00" />
+<img width="372" height="180" alt="image" src="https://github.com/user-attachments/assets/af660bc4-e092-41bd-a97f-70627292b432" />
 
 **AWT Mobs!**
 
 **Cybermat**
 This creature spawns in snow/ice biomes. Although only one spawns be careful as this little guy can pack a punch.
 
-<img width="892" height="689" alt="image" src="https://github.com/user-attachments/assets/27cd9bc8-f9e3-4d75-8933-554a142122d9" />
-
 **K-9**
 This robot dog first seen in classic who is now in minecraft! His crafting egg is craftable and you can tame him with processing Units!
-
-<img width="761" height="543" alt="image" src="https://github.com/user-attachments/assets/26812d84-65f2-4258-8a49-7f7df5d1620f" />
 
 * Crafting K-9
 
 <img width="374" height="184" alt="image" src="https://github.com/user-attachments/assets/9a8187cb-f214-4df2-9cf9-a836ab2664e3" />
+
+**Armour + Tools!**
+
+Progress above netherite! New ores, ingots and gear have been made. Be careful when progressing, don't wanna pull a Homelander on us...
 
 **Roundels!**
 
