@@ -61,7 +61,7 @@ Progress above netherite! New ores, ingots and gear have been made. Be careful w
 
 **Clothing**
 
-<img width="506" height="310" alt="image" src="https://github.com/user-attachments/assets/26da3f28-de25-4e04-ac3a-4c8710912604" />
+<img width="508" height="312" alt="image" src="https://github.com/user-attachments/assets/ade32f63-1235-4888-a467-21124fc823cf" />
 
 **Sonic Shades**
 
