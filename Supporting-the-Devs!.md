@@ -7,8 +7,6 @@ https://ko-fi.com/d1n04life
 
 * **Additional Helpers Section**
 
-**Torchwood's Section**
-
 **Andromeda's Section**
 * Andromeda's Ko-Fi
 https://ko-fi.com/andromeda24278
@@ -31,7 +29,7 @@ https://ko-fi.com/loqor
 https://ko-fi.com/duzoo
 
 **Discord Servers** (Please let us know when the links expire!)
-* The AIT Addons server brought to you by Theo and ThatRhynoGuy!
-https://discord.gg/GNunbkVh
 * The Official AIT server
 https://discord.gg/ZXQdFxTNKh
+* The AWT Server
+https://discord.gg/pR4H948328
