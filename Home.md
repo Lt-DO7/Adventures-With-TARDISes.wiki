@@ -9,9 +9,9 @@ Please check put the pages! We add quite a bit to AiT.
 [Curseforge Page](https://www.curseforge.com/minecraft/mc-mods/awt-adventures-with-tardis)
 
 **The Current Team consists of:**
-1. Founder, Main Dev: Dino
-2. Founder, Main Dev: Deo
-3. Current Owner: Leftisright
+1. Founder, Main Dev: Deo
+2. Current Owner: Leftisright
+3. Founder, Main Dev: Dino
 4. Assets: Scarfo
 5. Assets: thetardisowner, BlueEnbyGamer, NathanGames2020 and Kitkatcae!
 **Special thanks to Theo and Duzo as well!**
