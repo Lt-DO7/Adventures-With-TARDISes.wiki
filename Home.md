@@ -13,5 +13,6 @@ Please check put the pages! We add quite a bit to AiT.
 2. Current Owner: Leftisright
 3. Founder, Main Dev: Dino
 4. Modeller: Scarfo
-5. Assets: thetardisowner, BlueEnbyGamer, NathanGames2020 and Kitkatcae!
+5. Coders: EncData, Caleb
+6. Assets: thetardisowner, BlueEnbyGamer, NathanGames2020 and Kitkatcae!
 **Special thanks to Theo and Duzo as well!**
